@@ -1,3 +1,4 @@
+# Usage
 runRSEM_batch.py
 
 Run an entire folder of either trimmed/cleaned samples through RSEM against a static or strain specific index.  
@@ -41,3 +42,19 @@ Usage: runRSEM_batch.py inputPath indexPath indexFile numProcessors
                         denote strain.  The strain will be parsed and used to
                         align to a strain specific genome.
 ```
+# Example
+
+/usr/local/scripts/runRSEM_batch.py -a --rsem-bowtie2 --rsem-noBam --rsem-fwProb 0.0 -P -s -i .fq.gz -o /data/hi-seq/HRDP.Brain.totalRNA.2017-09-01/RSEM_test/ /data/hi-seq/HRDP.Brain.totalRNA.2017-09-01/cleanedReads/rn6.v1/ /data/rn6/index/rsem.ssg.ens/ .rn6.spikes 16  
+
+-a use /data/hi-seq/HRDP.Brain.totalRNA.2017-09-01/cleanedReads/rn6.v1/Sample/unmapped.end1.fq.gz as input files  
+-P paired input - also using .../Sample/unmapped.end2.fq.gz as R2 input  
+-s use strain specific genomes initial file name part delimited by either _ or - must match a strain name in the index location.  
+-i look for files with this suffix .fq.gz to allow differences in name such as .fastq.gz or .fq (please don't use noncompressed fastq files)  
+-o output folder  
+--rsem-bowtie2  RSEM parameter for bowtie2  
+--rsem-noBam   RSEM parameter do not output BAM file  
+--rsem-fwProb 0.0  RSEM parameter for strandedness   
+Input Folder
+Index Folder
+Index Suffix
+# of Processors to use   
