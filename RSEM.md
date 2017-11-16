@@ -3,7 +3,7 @@ runRSEM_batch.py
 
 Run an entire folder of either trimmed/cleaned samples through RSEM against a static or strain specific index.  
 ```  
-Usage: runRSEM_batch.py inputPath indexPath indexFile numProcessors  
+Usage: runRSEM_batch.py [options] inputPath indexPath indexFile numProcessors  
   
  Options:  
   --version             show program's version number and exit  
@@ -54,7 +54,7 @@ Usage: runRSEM_batch.py inputPath indexPath indexFile numProcessors
 --rsem-bowtie2  RSEM parameter for bowtie2  
 --rsem-noBam   RSEM parameter do not output BAM file  
 --rsem-fwProb 0.0  RSEM parameter for strandedness   
-Input Folder
-Index Folder
-Index Suffix
-# of Processors to use   
+Input Folder  Where is the input  
+Index Folder  Where are RSEM index files  
+Index Suffix  If strain specific alignment what is the common suffix of the file names ex .rn6.spikes for BXH2.rn6.spikes,BN.rn6.spikes,etc.  
+Number of Processors to use   
