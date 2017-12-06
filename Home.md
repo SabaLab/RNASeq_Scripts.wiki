@@ -20,9 +20,9 @@ Most scripts assume the following directory structure
 1. [[Genome Alignment]] - Align either trimmed or cleaned reads to genome using either strain specific genomes or a generic reference - hisat2
 1. [[RSEM]] - Align and quantitate a transcriptome - RSEM
 1. [[Small RNA Alignmet]] - a series of steps to align to strain specific smallRNA features seperated into miRNA, snoRNA, miscSmallRNA, miscLargeRNA and aligned in that order by aligning unaligned reads from the preceeding step - bowtie2
-
-[[Outline TotalRNA Commands]]
-[[Outline SmallRNA Commands]]
+  
+[[Outline TotalRNA Commands]]  
+[[Outline SmallRNA Commands]]  
 
 ## Misc Scripts
 * [[Stranded bamToBigWig]] - convert bam files to stranded bigWig files
